@@ -2,6 +2,8 @@
 
 A Hugo theme for personal sites and technical writing. It includes a compact homepage or a post grid, color palettes and light and dark modes, syntax highlighting, article outlines, tags, archives, and search.
 
+See the [changelog](CHANGELOG.md) for release history.
+
 ## Requirements
 
 Use **[Hugo 0.170.1](https://github.com/gohugoio/hugo/releases/tag/v0.170.1) or later**. The theme uses plain CSS and JavaScript, so the extended Hugo build and Node.js are optional. Install Git and Go if you use Hugo Modules. The example loads its fonts from Google Fonts and falls back to system fonts when they are unavailable.
@@ -24,10 +26,10 @@ Add the theme import to your site's Hugo configuration. If you already import a 
     path = "github.com/zer0ttl/hugo-inkframe-notes"
 ```
 
-After the release is published, pin the version and start the site.
+Pin the theme version and start the site.
 
 ```sh
-hugo mod get github.com/zer0ttl/hugo-inkframe-notes@v0.1.0
+hugo mod get github.com/zer0ttl/hugo-inkframe-notes@v0.1.2
 hugo server
 ```
 
@@ -123,16 +125,17 @@ title = "Example Notebook"
   ```
 
 - `themeMode` accepts `light`, `dark`, or `system`. `themePalette` accepts `ivory`, `sage`, `mist`, `lavender`, `sand`, or `rose`. A reader's selection overrides these defaults in their browser.
+- The selected mode applies to blockquotes, highlighted code, and `hugo-notice` callouts when that shortcode module is installed.
 
 ### Articles and page labels
 
-Add `tags`, `categories`, and a short `description` in post front matter. The post grid displays up to three lines of the description. Tags appear below each article and link to their listings.
+Add `tags`, `categories`, and a short `description` in post front matter. Each post preview puts the title first, followed by its metadata and up to three lines of the description. The entire preview links to the post. Tags appear below each article and link to their listings.
 
 Use `showToc: true` in a post's front matter to show an outline when the post has headings. You can also set `showToc = true` under site params and disable it for individual posts. Set `outlineLayout` to `inline` or `sidebar` in site params or a post's front matter. The right sidebar appears at desktop widths and moves above the content on narrow screens. Use `pageLabel: true` on a standalone page such as About to give it the same heading style as the list pages.
 
 Use language names on fenced code blocks for syntax highlighting. Long lines scroll inside their block, and the Copy code button appears when the browser supports clipboard access. Clipboard access generally requires HTTPS or a loopback address.
 
-### Archives and search
+### Archives, tags, and search
 
 Create these content pages with the corresponding front matter. Directory bundles with an `index.md` also work.
 
@@ -142,6 +145,8 @@ Create these content pages with the corresponding front matter. Directory bundle
 | `content/search.md` | `title: Search` and `layout: search` |
 
 The archive groups posts in your main sections by year. Search matches words in page titles, summaries, and text. It uses an index embedded in the search page and requires JavaScript. It does not require a JSON homepage output. Set `searchHidden: true` in front matter to exclude a page from search. Older sites using `layout: archive` can keep that layout name.
+
+The Tags page shows tag names and post counts in two columns, with one column at widths of 480px or less.
 
 ### Footer and licensing
 
@@ -154,6 +159,8 @@ The copyright year is set when Hugo builds the site. The copyright holder defaul
 ```
 
 Omit this setting to keep just the copyright notice. The theme code is covered separately by the [MIT License](LICENSE).
+
+The floating **Top** button appears at the lower right after the header scrolls out of view.
 
 ## Migrating an existing site
 

@@ -9,8 +9,7 @@
 .prose .chroma .lntd { border: 0; margin: 0; padding: 0; vertical-align: top; }
 .prose .chroma .nl { font-weight: bold; }
 
-:root:not([data-theme="dark"]) .prose .chroma .bp { color: #6a737d; }
-:root:not([data-theme="dark"]) .prose .chroma :is(.c, .c1, .ch, .cm, .cp, .cpf, .cs, .ln, .lnt, .w) { color: #57606a; }
+:root:not([data-theme="dark"]) .prose .chroma :is(.bp, .c, .c1, .ch, .cm, .cp, .cpf, .cs, .ln, .lnt, .w) { color: #57606a; }
 :root:not([data-theme="dark"]) .prose .chroma :is(.dl, .s, .s1, .s2, .sa, .sb, .sc, .sd, .se, .sh, .si, .sr, .sx) { color: #0a3069; }
 :root:not([data-theme="dark"]) .prose .chroma .err { background-color: #82071e; color: #f6f8fa; }
 :root:not([data-theme="dark"]) .prose .chroma :is(.fm, .nb, .nf, .ni) { color: #6639ba; }
@@ -19,7 +18,7 @@
 :root:not([data-theme="dark"]) .prose .chroma .gi { background-color: #dafbe1; color: #116329; }
 :root:not([data-theme="dark"]) .prose .chroma .hl { background-color: #e5e9ee; }
 :root:not([data-theme="dark"]) .prose .chroma :is(.il, .m, .mb, .mf, .mh, .mi, .mo, .nd, .no, .nt, .o, .or, .ow) { color: #0550ae; }
-:root:not([data-theme="dark"]) .prose .chroma :is(.k, .kc, .kd, .kn, .kp, .kr, .kt) { color: #cf222e; }
+:root:not([data-theme="dark"]) .prose .chroma :is(.k, .kc, .kd, .kn, .kp, .kr, .kt) { color: #b61e29; }
 :root:not([data-theme="dark"]) .prose .chroma .nl { color: #900; }
 :root:not([data-theme="dark"]) .prose .chroma .nn { color: #24292e; }
 :root:not([data-theme="dark"]) .prose .chroma :is(.nv, .vc, .vg, .vi, .vm) { color: #953800; }
@@ -28,7 +27,7 @@
 :root[data-theme="dark"] .prose .chroma :is(.c, .c1, .ch, .cm) { color: #8b949e; font-style: italic; }
 :root[data-theme="dark"] .prose .chroma :is(.cp, .cpf, .cs) { color: #8b949e; font-style: italic; font-weight: bold; }
 :root[data-theme="dark"] .prose .chroma :is(.dl, .gu, .kc, .kp, .ld, .nl, .nv, .py, .sa, .se, .sh, .sr, .vc, .vg, .vi, .vm) { color: #79c0ff; }
-:root[data-theme="dark"] .prose .chroma .err { color: #f85149; }
+:root[data-theme="dark"] .prose .chroma .err { color: #ff7b72; }
 :root[data-theme="dark"] .prose .chroma :is(.fm, .nd, .nf) { color: #d2a8ff; font-weight: bold; }
 :root[data-theme="dark"] .prose .chroma .gd { background-color: #490202; color: #ffa198; }
 :root[data-theme="dark"] .prose .chroma .ge { font-style: italic; }
