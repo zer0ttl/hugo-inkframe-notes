@@ -3,7 +3,7 @@
 
   <div class="site-search" role="search">
     <label for="search-query">Search the site</label>
-    <input id="search-query" type="search" placeholder="{{ .Params.placeholder | default "Search" }}" autocomplete="off">
+    <input id="search-query" type="search"{{ with .Params.placeholder }} placeholder="{{ . }}"{{ end }} autocomplete="off">
     <p id="search-status" role="status"></p>
     <ul id="search-results" aria-label="Search results"></ul>
     <noscript>Enable JavaScript to search the site.</noscript>
