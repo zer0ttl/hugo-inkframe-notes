@@ -36,6 +36,7 @@
 :root[data-palette="ivory"][data-theme="light"] {
   --bg: #eae2cf;
   --bg-soft: #f3ecda;
+  --page-background: linear-gradient(to right, var(--bg), var(--bg-soft));
   --fg: #090909;
   --muted: #3c3c3c;
   --line: #090909;
@@ -167,7 +168,7 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
   color: var(--fg);
-  background: var(--bg);
+  background: var(--page-background, var(--bg));
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.6;
