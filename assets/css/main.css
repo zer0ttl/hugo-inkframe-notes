@@ -419,27 +419,20 @@ select {
   box-shadow: none;
 }
 
-.post-grid {
+.post-grid,
+.post-nav {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 26px 44px;
 }
 
-.post-card {
+.post-card,
+.post-nav-item {
   border-top: 1px solid var(--line);
 }
 
-.post-nav-item:hover {
-  transform: translate(-3px, -3px);
-  box-shadow: 10px 10px 0 var(--shadow);
-}
-
-.post-nav-item:active {
-  transform: translate(3px, 3px);
-  box-shadow: none;
-}
-
-.post-card-link {
+.post-card-link,
+.post-nav-item {
   display: block;
   padding-block: 16px 8px;
 }
@@ -477,6 +470,7 @@ select {
 }
 
 .post-card h2,
+.post-nav-item strong,
 .term-row span,
 .archive-row span {
   text-decoration: underline;
@@ -485,12 +479,14 @@ select {
 }
 
 .post-card-link:hover h2,
+.post-nav-item:hover strong,
 .term-row:hover span,
 .archive-row:hover span {
   text-decoration-thickness: 2px;
 }
 
 .post-card-link:focus-visible,
+.post-nav-item:focus-visible,
 .term-row:focus-visible,
 .archive-row:focus-visible {
   outline: 2px solid currentColor;
@@ -891,24 +887,17 @@ select {
 }
 
 .post-nav {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
   margin-top: 48px;
 }
 
-.post-nav-item {
-  min-height: 104px;
-  padding: 20px 24px;
-  border: var(--border);
-  box-shadow: var(--shadow-md);
-  background: var(--bg-soft);
-  transition: transform 120ms ease, box-shadow 120ms ease;
+.post-nav-next {
+  grid-column: 2;
 }
 
 .post-nav-item span {
   display: block;
-  margin-bottom: 12px;
+  margin-top: 8px;
+  color: var(--muted);
   font-family: var(--font-mono);
   font-size: 0.7rem;
   font-weight: 700;
@@ -923,17 +912,6 @@ select {
   line-height: 1.1;
   letter-spacing: -0.01em;
   overflow-wrap: break-word;
-}
-
-.align-right {
-  text-align: right;
-}
-
-.is-empty {
-  visibility: hidden;
-  border: 0;
-  box-shadow: none;
-  background: transparent;
 }
 
 .term-list {
@@ -1098,7 +1076,8 @@ select {
     padding: 26px 20px 34px;
   }
 
-  .post-grid {
+  .post-grid,
+  .post-nav {
     grid-template-columns: 1fr;
     gap: 24px;
   }
@@ -1111,12 +1090,8 @@ select {
     padding: 8px 14px;
   }
 
-  .post-nav {
-    grid-template-columns: 1fr;
-  }
-
-  .align-right {
-    text-align: left;
+  .post-nav-next {
+    grid-column: auto;
   }
 
   .archive-row {
