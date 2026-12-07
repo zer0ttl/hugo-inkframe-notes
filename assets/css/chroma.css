@@ -1,72 +1,47 @@
-/* Generated with hugo gen chromastyles --style github-dark, scoped to article code. */
-/* PreWrapper */ .prose .chroma { color:#e6edf3;background-color:#0d1117; }
-/* Error */ .prose .chroma .err { color:#f85149 }
-/* LineLink */ .prose .chroma .lnlinks { outline:none;text-decoration:none;color:inherit }
-/* LineTableTD */ .prose .chroma .lntd { vertical-align:top;padding:0;margin:0;border:0; }
-/* LineTable */ .prose .chroma .lntable { border-spacing:0;padding:0;margin:0;border:0; }
-/* LineHighlight */ .prose .chroma .hl { background-color:#6e7681 }
-/* LineNumbersTable */ .prose .chroma .lnt { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#737679 }
-/* LineNumbers */ .prose .chroma .ln { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#6e7681 }
-/* Line */ .prose .chroma .line { display:flex; }
-/* Keyword */ .prose .chroma .k { color:#ff7b72 }
-/* KeywordConstant */ .prose .chroma .kc { color:#79c0ff }
-/* KeywordDeclaration */ .prose .chroma .kd { color:#ff7b72 }
-/* KeywordNamespace */ .prose .chroma .kn { color:#ff7b72 }
-/* KeywordPseudo */ .prose .chroma .kp { color:#79c0ff }
-/* KeywordReserved */ .prose .chroma .kr { color:#ff7b72 }
-/* KeywordType */ .prose .chroma .kt { color:#ff7b72 }
-/* NameClass */ .prose .chroma .nc { color:#f0883e;font-weight:bold }
-/* NameConstant */ .prose .chroma .no { color:#79c0ff;font-weight:bold }
-/* NameDecorator */ .prose .chroma .nd { color:#d2a8ff;font-weight:bold }
-/* NameEntity */ .prose .chroma .ni { color:#ffa657 }
-/* NameException */ .prose .chroma .ne { color:#f0883e;font-weight:bold }
-/* NameFunction */ .prose .chroma .nf { color:#d2a8ff;font-weight:bold }
-/* NameLabel */ .prose .chroma .nl { color:#79c0ff;font-weight:bold }
-/* NameNamespace */ .prose .chroma .nn { color:#ff7b72 }
-/* NameProperty */ .prose .chroma .py { color:#79c0ff }
-/* NameTag */ .prose .chroma .nt { color:#7ee787 }
-/* NameVariable */ .prose .chroma .nv { color:#79c0ff }
-/* Literal */ .prose .chroma .l { color:#a5d6ff }
-/* LiteralDate */ .prose .chroma .ld { color:#79c0ff }
-/* LiteralString */ .prose .chroma .s { color:#a5d6ff }
-/* LiteralStringAffix */ .prose .chroma .sa { color:#79c0ff }
-/* LiteralStringBacktick */ .prose .chroma .sb { color:#a5d6ff }
-/* LiteralStringChar */ .prose .chroma .sc { color:#a5d6ff }
-/* LiteralStringDelimiter */ .prose .chroma .dl { color:#79c0ff }
-/* LiteralStringDoc */ .prose .chroma .sd { color:#a5d6ff }
-/* LiteralStringDouble */ .prose .chroma .s2 { color:#a5d6ff }
-/* LiteralStringEscape */ .prose .chroma .se { color:#79c0ff }
-/* LiteralStringHeredoc */ .prose .chroma .sh { color:#79c0ff }
-/* LiteralStringInterpol */ .prose .chroma .si { color:#a5d6ff }
-/* LiteralStringOther */ .prose .chroma .sx { color:#a5d6ff }
-/* LiteralStringRegex */ .prose .chroma .sr { color:#79c0ff }
-/* LiteralStringSingle */ .prose .chroma .s1 { color:#a5d6ff }
-/* LiteralStringSymbol */ .prose .chroma .ss { color:#a5d6ff }
-/* LiteralNumber */ .prose .chroma .m { color:#a5d6ff }
-/* LiteralNumberBin */ .prose .chroma .mb { color:#a5d6ff }
-/* LiteralNumberFloat */ .prose .chroma .mf { color:#a5d6ff }
-/* LiteralNumberHex */ .prose .chroma .mh { color:#a5d6ff }
-/* LiteralNumberInteger */ .prose .chroma .mi { color:#a5d6ff }
-/* LiteralNumberIntegerLong */ .prose .chroma .il { color:#a5d6ff }
-/* LiteralNumberOct */ .prose .chroma .mo { color:#a5d6ff }
-/* Operator */ .prose .chroma .o { color:#ff7b72;font-weight:bold }
-/* OperatorWord */ .prose .chroma .ow { color:#ff7b72;font-weight:bold }
-/* Comment */ .prose .chroma .c { color:#8b949e;font-style:italic }
-/* CommentHashbang */ .prose .chroma .ch { color:#8b949e;font-style:italic }
-/* CommentMultiline */ .prose .chroma .cm { color:#8b949e;font-style:italic }
-/* CommentSingle */ .prose .chroma .c1 { color:#8b949e;font-style:italic }
-/* CommentSpecial */ .prose .chroma .cs { color:#8b949e;font-weight:bold;font-style:italic }
-/* CommentPreproc */ .prose .chroma .cp { color:#8b949e;font-weight:bold;font-style:italic }
-/* CommentPreprocFile */ .prose .chroma .cpf { color:#8b949e;font-weight:bold;font-style:italic }
-/* GenericDeleted */ .prose .chroma .gd { color:#ffa198;background-color:#490202 }
-/* GenericEmph */ .prose .chroma .ge { font-style:italic }
-/* GenericError */ .prose .chroma .gr { color:#ffa198 }
-/* GenericHeading */ .prose .chroma .gh { color:#79c0ff;font-weight:bold }
-/* GenericInserted */ .prose .chroma .gi { color:#56d364;background-color:#0f5323 }
-/* GenericOutput */ .prose .chroma .go { color:#8b949e }
-/* GenericPrompt */ .prose .chroma .gp { color:#8b949e }
-/* GenericStrong */ .prose .chroma .gs { font-weight:bold }
-/* GenericSubheading */ .prose .chroma .gu { color:#79c0ff }
-/* GenericTraceback */ .prose .chroma .gt { color:#ff7b72 }
-/* GenericUnderline */ .prose .chroma .gl { text-decoration:underline }
-/* TextWhitespace */ .prose .chroma .w { color:#6e7681 }
+/* Based on Hugo's github and github-dark Chroma styles. */
+.prose .chroma { color: var(--code-fg); background-color: var(--code-bg); }
+
+.prose .chroma .gl { text-decoration: underline; }
+.prose .chroma .line { display: flex; }
+.prose .chroma :is(.ln, .lnt) { -webkit-user-select: none; margin-right: 0.4em; padding: 0 0.4em 0 0.4em; user-select: none; white-space: pre; }
+.prose .chroma .lnlinks { color: inherit; outline: none; text-decoration: none; }
+.prose .chroma .lntable { border: 0; border-spacing: 0; margin: 0; padding: 0; }
+.prose .chroma .lntd { border: 0; margin: 0; padding: 0; vertical-align: top; }
+.prose .chroma .nl { font-weight: bold; }
+
+:root:not([data-theme="dark"]) .prose .chroma .bp { color: #6a737d; }
+:root:not([data-theme="dark"]) .prose .chroma :is(.c, .c1, .ch, .cm, .cp, .cpf, .cs, .ln, .lnt, .w) { color: #57606a; }
+:root:not([data-theme="dark"]) .prose .chroma :is(.dl, .s, .s1, .s2, .sa, .sb, .sc, .sd, .se, .sh, .si, .sr, .sx) { color: #0a3069; }
+:root:not([data-theme="dark"]) .prose .chroma .err { background-color: #82071e; color: #f6f8fa; }
+:root:not([data-theme="dark"]) .prose .chroma :is(.fm, .nb, .nf, .ni) { color: #6639ba; }
+:root:not([data-theme="dark"]) .prose .chroma .gd { background-color: #ffebe9; color: #82071e; }
+:root:not([data-theme="dark"]) .prose .chroma :is(.ge, .go, .na, .nc, .nx, .p) { color: #1f2328; }
+:root:not([data-theme="dark"]) .prose .chroma .gi { background-color: #dafbe1; color: #116329; }
+:root:not([data-theme="dark"]) .prose .chroma .hl { background-color: #e5e9ee; }
+:root:not([data-theme="dark"]) .prose .chroma :is(.il, .m, .mb, .mf, .mh, .mi, .mo, .nd, .no, .nt, .o, .or, .ow) { color: #0550ae; }
+:root:not([data-theme="dark"]) .prose .chroma :is(.k, .kc, .kd, .kn, .kp, .kr, .kt) { color: #cf222e; }
+:root:not([data-theme="dark"]) .prose .chroma .nl { color: #900; }
+:root:not([data-theme="dark"]) .prose .chroma .nn { color: #24292e; }
+:root:not([data-theme="dark"]) .prose .chroma :is(.nv, .vc, .vg, .vi, .vm) { color: #953800; }
+:root:not([data-theme="dark"]) .prose .chroma .ss { color: #032f62; }
+
+:root[data-theme="dark"] .prose .chroma :is(.c, .c1, .ch, .cm) { color: #8b949e; font-style: italic; }
+:root[data-theme="dark"] .prose .chroma :is(.cp, .cpf, .cs) { color: #8b949e; font-style: italic; font-weight: bold; }
+:root[data-theme="dark"] .prose .chroma :is(.dl, .gu, .kc, .kp, .ld, .nl, .nv, .py, .sa, .se, .sh, .sr, .vc, .vg, .vi, .vm) { color: #79c0ff; }
+:root[data-theme="dark"] .prose .chroma .err { color: #f85149; }
+:root[data-theme="dark"] .prose .chroma :is(.fm, .nd, .nf) { color: #d2a8ff; font-weight: bold; }
+:root[data-theme="dark"] .prose .chroma .gd { background-color: #490202; color: #ffa198; }
+:root[data-theme="dark"] .prose .chroma .ge { font-style: italic; }
+:root[data-theme="dark"] .prose .chroma :is(.gh, .no) { color: #79c0ff; font-weight: bold; }
+:root[data-theme="dark"] .prose .chroma .gi { background-color: #0f5323; color: #56d364; }
+:root[data-theme="dark"] .prose .chroma :is(.go, .gp, .ln, .lnt, .w) { color: #8b949e; }
+:root[data-theme="dark"] .prose .chroma .gr { color: #ffa198; }
+:root[data-theme="dark"] .prose .chroma .gs { font-weight: bold; }
+:root[data-theme="dark"] .prose .chroma :is(.gt, .k, .kd, .kn, .kr, .kt, .nn) { color: #ff7b72; }
+:root[data-theme="dark"] .prose .chroma .hl { background-color: #222d3b; }
+:root[data-theme="dark"] .prose .chroma :is(.il, .l, .m, .mb, .mf, .mh, .mi, .mo, .s, .s1, .s2, .sb, .sc, .sd, .si, .ss, .sx) { color: #a5d6ff; }
+:root[data-theme="dark"] .prose .chroma :is(.nc, .ne) { color: #f0883e; font-weight: bold; }
+:root[data-theme="dark"] .prose .chroma .ni { color: #ffa657; }
+:root[data-theme="dark"] .prose .chroma .nt { color: #7ee787; }
+:root[data-theme="dark"] .prose .chroma .nx { color: #e6edf3; }
+:root[data-theme="dark"] .prose .chroma :is(.o, .or, .ow) { color: #ff7b72; font-weight: bold; }

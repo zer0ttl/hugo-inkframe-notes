@@ -159,4 +159,4 @@ Omit this setting to keep just the copyright notice. The theme code is covered s
 
 Keep your existing content, permalink, taxonomy, and mount settings. Keep imports that provide shortcodes still used by your posts. If your old theme required a JSON homepage output only for search, remove that output when you switch. Build the production site locally and check old URLs before deploying.
 
-The [official Hugo Modules guide](https://gohugo.io/hugo-modules/use-modules/) explains versioning and local replacements. The Chroma stylesheet in this theme is generated using Hugo's `hugo gen chromastyles --style github-dark` and scoped to article content.
+The [official Hugo Modules guide](https://gohugo.io/hugo-modules/use-modules/) explains versioning and local replacements. Article syntax colors are based on Hugo's `hugo gen chromastyles` output for `github` and `github-dark`. The theme enables class-based highlighting so syntax colors follow the selected mode.
