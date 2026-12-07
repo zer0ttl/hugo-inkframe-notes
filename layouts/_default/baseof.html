@@ -8,9 +8,9 @@
         {{ block "main" . }}{{ end }}
       </main>
       {{ partial "footer.html" . }}
+      <button class="back-to-top" type="button" data-back-to-top hidden>
+        <span aria-hidden="true">↑</span> Top
+      </button>
     </div>
-    <button class="back-to-top" type="button" data-back-to-top hidden>
-      <span aria-hidden="true">↑</span> Back to top
-    </button>
   </body>
 </html>

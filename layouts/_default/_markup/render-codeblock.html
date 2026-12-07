@@ -3,5 +3,6 @@
     <span class="code-copy-icon" aria-hidden="true"></span>
   </button>
   <span class="code-copy-status" role="status"></span>
-  {{ (transform.HighlightCodeBlock .).Wrapped }}
+  {{ $options := merge .Options (dict "noClasses" false) }}
+  {{ (transform.HighlightCodeBlock . $options).Wrapped }}
 </div>

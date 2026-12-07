@@ -1,0 +1,28 @@
+# Changelog
+
+## [0.1.2]
+
+### Changed
+
+- Use clear page headings and simpler post previews with the title before the metadata.
+- Show archives and tag counts as ruled lists. Tags use two columns on wider screens.
+- Align article prose to the start of each line.
+- Shorten the footer license text and keep the floating **Top** button as the way back up the page.
+
+### Fixed
+
+- Keep the floating **Top** button inside the right edge of the site frame on desktop and mobile.
+- Apply the selected light or dark mode to blockquotes, code blocks and copy controls, notice callouts, and filter and pagination hover states.
+- Improve the contrast of keywords, built-ins, and errors on highlighted code lines.
+
+## [0.1.1]
+
+- Replace the separate Copy code button with an icon inside each code block and retain accessible copy feedback.
+
+## [0.1.0]
+
+- Initial release with two homepage layouts, light and dark palettes, archives, tags, search, article outlines, and syntax highlighting.
+
+[0.1.2]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.1.1...v0.1.2
+[0.1.1]: https://github.com/zer0ttl/hugo-inkframe-notes/releases/tag/v0.1.1
+[0.1.0]: https://github.com/zer0ttl/hugo-inkframe-notes/tree/v0.1.0
