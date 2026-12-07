@@ -36,12 +36,12 @@
 :root[data-palette="ivory"][data-theme="light"] {
   --bg: #eae2cf;
   --bg-soft: #f3ecda;
-  --page-background: linear-gradient(to right, var(--bg), var(--bg-soft));
   --fg: #090909;
   --muted: #3c3c3c;
   --line: #090909;
   --shadow: #090909;
   --accent: #c8bca7;
+  --shell-background: linear-gradient(to right, var(--bg-soft), color-mix(in srgb, var(--bg-soft), var(--accent) 65%));
 }
 
 :root[data-palette="ivory"][data-theme="dark"] {
@@ -168,7 +168,7 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
   color: var(--fg);
-  background: var(--page-background, var(--bg));
+  background: var(--bg);
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.6;
@@ -209,7 +209,8 @@ select {
   min-height: calc(100vh - 2 * var(--site-gutter));
   min-height: calc(100svh - 2 * var(--site-gutter));
   margin: var(--site-gutter) auto;
-  background: var(--bg-soft);
+  background-color: var(--bg-soft);
+  background-image: var(--shell-background, none);
   border: var(--border);
   box-shadow: var(--shadow-lg);
 }
