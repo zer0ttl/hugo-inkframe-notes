@@ -200,10 +200,11 @@ select {
 
 .site-shell {
   --site-gutter: 42px;
+  --site-inline-gutter: 24px;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto 1fr auto;
-  width: min(calc(100% - 48px), var(--site-width));
+  width: min(calc(100% - 2 * var(--site-inline-gutter)), var(--site-width));
   max-width: 100%;
   min-height: calc(100vh - 2 * var(--site-gutter));
   min-height: calc(100svh - 2 * var(--site-gutter));
@@ -1011,8 +1012,8 @@ select {
 
 @media (max-width: 820px) {
   .site-shell {
-    width: min(calc(100% - 24px), var(--site-width));
     --site-gutter: 18px;
+    --site-inline-gutter: 12px;
     box-shadow: var(--shadow-md);
   }
 
@@ -1106,8 +1107,8 @@ select {
   }
 
   .site-shell {
-    width: calc(100% - 16px);
     --site-gutter: 12px;
+    --site-inline-gutter: 8px;
     box-shadow: var(--shadow-sm);
   }
 
@@ -1276,8 +1277,7 @@ select {
 .back-to-top {
   position: fixed;
   z-index: 9;
-  justify-self: end;
-  margin-inline-end: max(16px, env(safe-area-inset-right, 0px));
+  right: calc(max(var(--site-inline-gutter), (100% - var(--site-width)) / 2) + max(16px, env(safe-area-inset-right, 0px)));
   bottom: calc(var(--site-gutter) + max(16px, env(safe-area-inset-bottom, 0px)));
   min-height: 44px;
   padding: 6px 12px;
