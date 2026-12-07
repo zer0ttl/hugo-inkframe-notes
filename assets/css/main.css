@@ -624,10 +624,6 @@ select {
   margin-inline: auto;
 }
 
-.post-page .prose :is(p, li) {
-  text-align: justify;
-}
-
 .post-page .prose img {
   display: block;
   margin-inline: auto;
