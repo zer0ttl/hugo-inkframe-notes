@@ -29,7 +29,7 @@ Add the theme import to your site's Hugo configuration. If you already import a 
 Pin the theme version and start the site.
 
 ```sh
-hugo mod get github.com/zer0ttl/hugo-inkframe-notes@v0.1.2
+hugo mod get github.com/zer0ttl/hugo-inkframe-notes@v0.1.3
 hugo server
 ```
 
@@ -145,6 +145,8 @@ Create these content pages with the corresponding front matter. Directory bundle
 | `content/search.md` | `title: Search` and `layout: search` |
 
 The archive groups posts in your main sections by year. Search matches words in page titles, summaries, and text. It uses an index embedded in the search page and requires JavaScript. It does not require a JSON homepage output. Set `searchHidden: true` in front matter to exclude a page from search. Older sites using `layout: archive` can keep that layout name.
+
+Set `placeholder` on the Search page if an example query would help readers.
 
 The Tags page shows tag names and post counts in two columns, with one column at widths of 480px or less.
 
