@@ -128,7 +128,7 @@ title = "Example Notebook"
 
 Add `tags`, `categories`, and a short `description` in post front matter. The post grid displays up to three lines of the description. Tags appear below each article and link to their listings.
 
-Use `showToc: true` in a post's front matter to show an outline when the post has headings. You can also set `showToc = true` under site params and disable it for individual posts. Set `outlineLayout` to `inline` or `sidebar` in site params or a post's front matter. The right sidebar appears at desktop widths and moves above the content on narrow screens. Use `pageLabel: true` on a standalone page such as About to display its title as a compact label.
+Use `showToc: true` in a post's front matter to show an outline when the post has headings. You can also set `showToc = true` under site params and disable it for individual posts. Set `outlineLayout` to `inline` or `sidebar` in site params or a post's front matter. The right sidebar appears at desktop widths and moves above the content on narrow screens. Use `pageLabel: true` on a standalone page such as About to give it the same heading style as the list pages.
 
 Use language names on fenced code blocks for syntax highlighting. Long lines scroll inside their block, and the Copy code button appears when the browser supports clipboard access. Clipboard access generally requires HTTPS or a loopback address.
 

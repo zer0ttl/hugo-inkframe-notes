@@ -1,9 +1,9 @@
 {{ define "main" }}
   {{ partial "list-header.html" (dict "title" .Title) }}
 
-  <section class="term-grid" aria-label="Terms">
+  <section class="term-list" aria-label="{{ .Title }}">
     {{ range .Data.Terms.ByCount }}
-      <a class="term-card" href="{{ .Page.RelPermalink }}">
+      <a class="term-row" href="{{ .Page.RelPermalink }}">
         <span>{{ .Page.Title }}</span>
         <strong>{{ .Count }}</strong>
       </a>
