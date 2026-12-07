@@ -41,7 +41,6 @@
   --line: #090909;
   --shadow: #090909;
   --accent: #c8bca7;
-  --shell-background: linear-gradient(to right, var(--bg-soft), color-mix(in srgb, var(--bg-soft), var(--accent) 65%));
 }
 
 :root[data-palette="ivory"][data-theme="dark"] {
@@ -209,8 +208,7 @@ select {
   min-height: calc(100vh - 2 * var(--site-gutter));
   min-height: calc(100svh - 2 * var(--site-gutter));
   margin: var(--site-gutter) auto;
-  background-color: var(--bg-soft);
-  background-image: var(--shell-background, none);
+  background: var(--bg-soft);
   border: var(--border);
   box-shadow: var(--shadow-lg);
 }
