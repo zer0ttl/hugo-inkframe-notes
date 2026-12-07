@@ -29,7 +29,7 @@ Add the theme import to your site's Hugo configuration. If you already import a 
 Pin the theme version and start the site.
 
 ```sh
-hugo mod get github.com/zer0ttl/hugo-inkframe-notes@v0.1.3
+hugo mod get github.com/zer0ttl/hugo-inkframe-notes@v0.1.4
 hugo server
 ```
 
@@ -130,6 +130,8 @@ title = "Example Notebook"
 ### Articles and page labels
 
 Add `tags`, `categories`, and a short `description` in post front matter. Each post preview puts the title first, followed by its metadata and up to three lines of the description. The entire preview links to the post. Tags appear below each article and link to their listings.
+
+Previous and next post links appear below the article when available. They sit side by side on wider screens and stack on mobile.
 
 Use `showToc: true` in a post's front matter to show an outline when the post has headings. You can also set `showToc = true` under site params and disable it for individual posts. Set `outlineLayout` to `inline` or `sidebar` in site params or a post's front matter. The right sidebar appears at desktop widths and moves above the content on narrow screens. Use `pageLabel: true` on a standalone page such as About to give it the same heading style as the list pages.
 

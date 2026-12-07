@@ -36,24 +36,20 @@
       </nav>
     {{ end }}
 
-    {{ if $isPost }}
+    {{ if and $isPost (or .PrevInSection .NextInSection) }}
       <nav class="post-nav" aria-label="Post navigation">
         {{ with .PrevInSection }}
           <a class="post-nav-item" href="{{ .RelPermalink }}">
-            <span>← Previous Post</span>
             <strong>{{ .Title }}</strong>
+            <span>← Previous post</span>
           </a>
-        {{ else }}
-          <span class="post-nav-item is-empty"></span>
         {{ end }}
 
         {{ with .NextInSection }}
-          <a class="post-nav-item align-right" href="{{ .RelPermalink }}">
-            <span>Next Post →</span>
+          <a class="post-nav-item post-nav-next" href="{{ .RelPermalink }}">
             <strong>{{ .Title }}</strong>
+            <span>Next post →</span>
           </a>
-        {{ else }}
-          <span class="post-nav-item is-empty"></span>
         {{ end }}
       </nav>
     {{ end }}
