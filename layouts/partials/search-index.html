@@ -1,0 +1,7 @@
+{{- $entries := slice -}}
+{{- range site.RegularPages -}}
+  {{- if and (not .Params.searchHidden) (not (in (slice "search" "archive" "archives") .Layout)) -}}
+    {{- $entries = $entries | append (dict "title" .Title "url" .RelPermalink "summary" (.Summary | plainify) "body" .Plain) -}}
+  {{- end -}}
+{{- end -}}
+{{- return (resources.FromString "inkframe/search.json" ($entries | jsonify) | fingerprint).RelPermalink -}}

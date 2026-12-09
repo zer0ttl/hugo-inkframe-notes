@@ -12,5 +12,9 @@
         <span aria-hidden="true">↑</span> Top
       </button>
     </div>
+    {{ partial "search-dialog.html" . }}
+    {{ with resources.Get "js/search.js" | minify | fingerprint }}
+      <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+    {{ end }}
   </body>
 </html>

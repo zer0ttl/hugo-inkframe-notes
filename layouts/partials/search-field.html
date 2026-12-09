@@ -1,0 +1,7 @@
+<div class="site-search" role="search" data-search data-search-index="{{ partialCached "search-index.html" .page site.Language.Lang }}">
+  <label for="{{ .id }}">Search the site</label>
+  <input id="{{ .id }}" type="search"{{ with .placeholder }} placeholder="{{ . }}"{{ end }} autocomplete="off" data-search-query>
+  <p role="status" data-search-status></p>
+  <ul aria-label="Search results" data-search-results></ul>
+  <noscript>Enable JavaScript to search the site.</noscript>
+</div>

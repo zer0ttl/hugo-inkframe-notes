@@ -1,0 +1,9 @@
+<dialog class="search-dialog" aria-labelledby="search-dialog-title" data-search-dialog>
+  <header>
+    <h2 id="search-dialog-title">Search</h2>
+    <form method="dialog">
+      <button type="submit" class="filter-pill">Close</button>
+    </form>
+  </header>
+  {{ partial "search-field.html" (dict "id" "search-dialog-query" "page" .) }}
+</dialog>
