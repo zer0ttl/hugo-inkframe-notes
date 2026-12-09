@@ -1343,3 +1343,42 @@ select {
     opacity: 1;
   }
 }
+
+.search-dialog {
+  width: min(42rem, calc(100% - 2rem));
+  max-height: min(80vh, 42rem);
+  overflow: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: var(--border);
+  box-shadow: var(--shadow-md);
+  background: var(--bg-soft);
+  color: var(--fg);
+}
+
+.search-dialog::backdrop {
+  background: rgb(0 0 0 / 55%);
+}
+
+.search-dialog header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.search-dialog h2 {
+  margin: 0;
+}
+
+.main-nav [data-search-open] {
+  white-space: nowrap;
+}
+
+.search-shortcut {
+  padding: 0.08em 0.35em;
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+}

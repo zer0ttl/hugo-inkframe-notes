@@ -146,7 +146,7 @@ Create these content pages with the corresponding front matter. Directory bundle
 | `content/archives.md` | `title: Archives` and `layout: archives` |
 | `content/search.md` | `title: Search` and `layout: search` |
 
-The archive groups posts in your main sections by year. Search matches words in page titles, summaries, and text. It uses an index embedded in the search page and requires JavaScript. It does not require a JSON homepage output. Set `searchHidden: true` in front matter to exclude a page from search. Older sites using `layout: archive` can keep that layout name.
+The archive groups posts in your main sections by year. Search matches words in page titles, summaries, and text. Press `/` on any page to open the search dialog. The dialog and standalone search page load the same Hugo-generated index and require JavaScript. It does not require a JSON homepage output. Set `searchHidden: true` in front matter to exclude a page from search. Older sites using `layout: archive` can keep that layout name.
 
 Set `placeholder` on the Search page if an example query would help readers.
 

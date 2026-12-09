@@ -5,7 +5,8 @@
     <nav class="main-nav" aria-label="Main navigation">
       {{ if site.Menus.main }}
         {{ range site.Menus.main }}
-          <a href="{{ .URL | relURL }}" class="{{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}is-active{{ end }}">{{ .Name }}</a>
+          {{ $isSearch := or (eq (strings.TrimSuffix "/" (.URL | relURL)) (strings.TrimSuffix "/" ("/search/" | relURL))) (and .Page (eq .Page.Layout "search")) }}
+          <a href="{{ .URL | relURL }}"{{ if $isSearch }} data-search-open{{ end }} class="{{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}is-active{{ end }}">{{ .Name }}{{ if $isSearch }} <kbd class="search-shortcut" aria-hidden="true" hidden>/</kbd>{{ end }}</a>
         {{ end }}
       {{ else }}
         {{ $sections := site.Params.mainSections | default (slice "posts") }}
