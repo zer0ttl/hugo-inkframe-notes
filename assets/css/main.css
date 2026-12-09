@@ -1320,3 +1320,26 @@ select {
 .archive-year h2 {
   scroll-margin-top: 2rem;
 }
+
+.heading-permalink {
+  display: inline-block;
+  margin-inline-start: 0.25em;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.75em;
+}
+
+.heading-permalink::before {
+  content: "#";
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .heading-permalink {
+    opacity: 0;
+  }
+
+  :is(h1, h2, h3, h4, h5, h6):hover > .heading-permalink,
+  .heading-permalink:focus-visible {
+    opacity: 1;
+  }
+}
