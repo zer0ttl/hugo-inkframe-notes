@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0]
+
+### Added
+
+- Open full-text search from the navbar or by pressing `/`. The standalone search page shares the same index.
+- Share direct links to article headings and archive years. Archive years show post counts.
+
+### Fixed
+
+- Keep the navbar compact across desktop and mobile widths.
+
 ## [0.1.4]
 
 - Style previous and next post links like blog previews, with thin dividers and underlined titles. Stack the available links on smaller screens.
@@ -31,6 +42,7 @@
 
 - Initial release with two homepage layouts, light and dark palettes, archives, tags, search, article outlines, and syntax highlighting.
 
+[0.2.0]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.1.4...v0.2.0
 [0.1.4]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/zer0tl/hugo-inkframe-notes/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.1.1...v0.1.2
