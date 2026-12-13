@@ -1,8 +1,6 @@
 (function () {
   var root = document.documentElement;
   var modeButton = document.querySelector("[data-theme-toggle]");
-  var modeIcon = document.querySelector("[data-mode-icon]");
-  var modeLabel = document.querySelector("[data-mode-label]");
   var paletteSelect = document.querySelector("[data-palette-select]");
   var themeMeta = document.querySelector('meta[name="theme-color"]');
   var validModes = ["light", "dark"];
@@ -27,8 +25,6 @@
     root.dataset.theme = mode;
     root.dataset.palette = palette;
 
-    if (modeIcon) modeIcon.textContent = mode === "dark" ? "\u2600" : "\u263E";
-    if (modeLabel) modeLabel.textContent = mode.charAt(0).toUpperCase() + mode.slice(1);
     if (modeButton) modeButton.setAttribute("aria-pressed", mode === "dark" ? "true" : "false");
     if (paletteSelect) paletteSelect.value = palette;
 
@@ -82,6 +78,26 @@
       });
     });
   }
+
+  var menu = document.querySelector(".nav-toggle");
+  function setMenu(open) {
+    document.body.classList.toggle("nav-open", open);
+    menu.setAttribute("aria-expanded", String(open));
+  }
+  menu.addEventListener("click", function () {
+    var open = menu.getAttribute("aria-expanded") !== "true";
+    setMenu(open);
+    if (open) document.querySelector(".main-nav a")?.focus();
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && document.body.classList.contains("nav-open")) {
+      setMenu(false);
+      menu.focus();
+    }
+  });
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".nav-toggle")) setMenu(false);
+  });
 
   var backToTop = document.querySelector("[data-back-to-top]");
   var header = document.querySelector(".site-header");

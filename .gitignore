@@ -4,3 +4,4 @@ resources/_gen/
 hugo_cache/
 .env
 .env.*
+.taste-skill/

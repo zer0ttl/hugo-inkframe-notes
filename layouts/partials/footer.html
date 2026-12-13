@@ -1,10 +1,11 @@
 <footer class="site-footer">
-  <div>
+  <div class="footer-row">
     <span>© {{ now.Format "2006" }} {{ site.Params.copyrightHolder | default site.Title }}</span>
     {{ with site.Params.footerLicense }}
-      {{ if and .name .url }}
-        <div>Licensed under <a href="{{ .url }}" rel="license">{{ .name }}</a> unless otherwise noted.</div>
-      {{ end }}
+      {{ if and .name .url }}<a href="{{ .url }}" rel="license" title="Unless otherwise noted">{{ .name }}</a>{{ end }}
+    {{ end }}
+    {{ with site.Home.OutputFormats.Get "rss" }}
+      <a href="{{ .RelPermalink }}"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><circle cx="3" cy="13" r="2"/><path d="M1 1a14 14 0 0 1 14 14h-3A11 11 0 0 0 1 4zm0 5a9 9 0 0 1 9 9H7a6 6 0 0 0-6-6z"/></svg> RSS</a>
     {{ end }}
   </div>
 </footer>
