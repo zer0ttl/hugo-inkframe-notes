@@ -1,12 +1,12 @@
 # Inkframe Notes
 
-A Hugo theme for personal sites and technical writing. It includes a compact homepage or a post grid, color palettes and light and dark modes, syntax highlighting, article outlines, tags, archives, and search.
+A Hugo theme for personal sites and technical writing. It includes a compact homepage or a post index, color palettes and light and dark modes, syntax highlighting, article outlines, tags, archives, and search.
 
 See the [changelog](CHANGELOG.md) for release history.
 
 ## Requirements
 
-Use **[Hugo 0.170.1](https://github.com/gohugoio/hugo/releases/tag/v0.170.1) or later**. The theme uses plain CSS and JavaScript, so the extended Hugo build and Node.js are optional. Install Git and Go if you use Hugo Modules. The example loads its fonts from Google Fonts and falls back to system fonts when they are unavailable.
+Use **[Hugo 0.170.1](https://github.com/gohugoio/hugo/releases/tag/v0.170.1) or later**. The theme uses plain CSS and JavaScript, so the extended Hugo build and Node.js are optional. Install Git and Go if you use Hugo Modules. The theme serves Red Hat Display and Red Hat Text locally. Font and motion library licenses are in `static/inkframe/`.
 
 ## Install
 
@@ -108,7 +108,7 @@ title = "Example Notebook"
 ### Homepage and palettes
 
 - `homeLayout = "grid"` shows recent posts and category links. The heading defaults to your site title.
-- `homeLayout = "intro"` shows a centered introduction, using `homeIntro` as the text. Add a `[[params.homeLinks]]` entry for each button, with a `label` and a `url`. For example:
+- `homeLayout = "intro"` shows `homeTitle` (defaulting to the site title), `homeIntro`, and a pixel-art computer. Override `layouts/partials/terminal.html` to change the illustration. Set `params.brand` to override the hostname in the header. Add a `[[params.homeLinks]]` entry for each button, with a `label` and a `url`. For example:
 
   ```toml
   [params]
@@ -129,7 +129,7 @@ title = "Example Notebook"
 
 ### Articles and page labels
 
-Add `tags`, `categories`, and a short `description` in post front matter. Each post preview puts the title first, followed by its metadata and up to three lines of the description. The entire preview links to the post. Tags appear below each article and link to their listings.
+Add `tags`, `categories`, and a short `description` in post front matter. Each post preview shows its title, metadata, and description or summary. The entire preview links to the post. Tags appear below each article and link to their listings.
 
 Previous and next post links appear below the article when available. They sit side by side on wider screens and stack on mobile.
 
