@@ -248,6 +248,8 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 800; }
 .landing-intro h1 { font-size: clamp(4rem, min(9.4vw, 15svh), 8.6rem); line-height: .91; letter-spacing: -.052em; word-spacing: .055em; }
 .landing-intro h1 span { color: var(--accent); }
 .hero__art { width: 100%; padding-left: 9%; }
+:root:not([data-theme="dark"]) .face-evil,
+[data-theme="dark"] .face-friendly { display: none; }
 .hero p { text-wrap: pretty; max-width: 46ch; margin-top: 30px; font-size: clamp(1.15rem, 1.6vw, 1.42rem); line-height: 1.48; }
 .landing-actions, .filter-row, .pagination, .post-meta, .post-nav { flex-wrap: wrap; gap: 14px; }
 .landing-actions { margin-top: 32px; gap: 18px; }
