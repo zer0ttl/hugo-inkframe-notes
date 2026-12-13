@@ -33,6 +33,12 @@
     <meta name="twitter:card" content="summary">
   {{ end }}
   {{ if fileExists "static/favicon.ico" }}<link rel="icon" href="{{ "favicon.ico" | relURL }}">{{ end }}
+  <link rel="stylesheet" href="{{ "inkframe/motion/motion.css" | relURL }}">
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script type="module" src="{{ "inkframe/motion/motion.js" | relURL }}"></script>
+  {{ if and .IsHome (eq site.Params.homeLayout "intro") }}
+    <script type="module" src="{{ "inkframe/moments/moments.js" | relURL }}"></script>
+  {{ end }}
   {{ $css := resources.Get "css/main.css" }}
   {{ if $css }}
     {{ $css = $css | minify | fingerprint }}

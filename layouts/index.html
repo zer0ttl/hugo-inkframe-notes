@@ -1,10 +1,10 @@
 {{ define "main" }}
   {{ if eq site.Params.homeLayout "intro" }}
-    <section class="hero landing-intro">
+    <section class="hero landing-intro" data-enter>
       <div class="wrap">
         <div class="hero-text">
-          <div class="intro-copy">
-            <h1>{{ $title := site.Params.homeTitle | default site.Title }}{{ $title }}{{ if not (findRE "[.!?]$" $title) }}<span aria-hidden="true">.</span>{{ end }}</h1>
+          <div class="intro-copy" data-moment="word-highlight">
+            <h1 data-enter-whole>{{ $title := site.Params.homeTitle | default site.Title }}{{ $title }}{{ if not (findRE "[.!?]$" $title) }}<span aria-hidden="true">.</span>{{ end }}</h1>
             <p class="hero__lead">{{ site.Params.homeIntro | default site.Params.description }}</p>
             {{ with site.Params.homeLinks }}
               <div class="landing-actions hero__actions">
@@ -20,7 +20,7 @@
       </div>
     </section>
   {{ else }}
-    <section class="hero">
+    <section class="hero" data-enter>
       <h1>{{ site.Params.homeTitle | default site.Title }}</h1>
       {{ with site.Params.homeIntro }}<p>{{ . }}</p>{{ end }}
     </section>
