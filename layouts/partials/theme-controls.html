@@ -1,14 +1,20 @@
-<div class="theme-controls" aria-label="Theme controls">
-  <button class="mode-toggle" type="button" data-theme-toggle aria-label="Toggle light or dark mode">
-    <span class="mode-toggle__icon" data-mode-icon aria-hidden="true"></span>
-    <span class="mode-toggle__label" data-mode-label>Light</span>
+<div class="theme-controls">
+  <button class="mode-button" type="button" data-theme-toggle aria-label="Dark mode" title="Toggle dark mode">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+      <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g>
+    </svg>
   </button>
-  <select class="palette-select" data-palette-select aria-label="Color palette">
-    <option value="ivory">Ivory</option>
-    <option value="sage">Sage</option>
-    <option value="mist">Mist Blue</option>
-    <option value="lavender">Lavender</option>
-    <option value="sand">Sand</option>
-    <option value="rose">Rose</option>
-  </select>
+  <button class="palette-button" type="button" popovertarget="palette" aria-label="Change palette" title="Change palette"></button>
+  <div popover id="palette">
+    <label for="colors">Color palette</label>
+    <select id="colors" data-palette-select>
+      <option value="ivory">Ivory</option>
+      <option value="sage">Sage</option>
+      <option value="mist">Mist Blue</option>
+      <option value="lavender">Lavender</option>
+      <option value="sand">Sand</option>
+      <option value="rose">Rose</option>
+    </select>
+  </div>
 </div>

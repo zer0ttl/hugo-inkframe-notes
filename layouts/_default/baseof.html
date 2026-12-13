@@ -1,17 +1,16 @@
+{{ $landing := and .IsHome (eq site.Params.homeLayout "intro") }}
 <!doctype html>
-<html lang="{{ site.Language.Lang | default "en" }}"{{ if and .IsPage (.Param "showToc") (eq (.Param "outlineLayout") "sidebar") (in .TableOfContents "href=") }} data-outline="sidebar"{{ end }}>
+<html data-type="service" data-radius="sharp" data-buttons="arrow" data-motion="on" lang="{{ site.Language.Lang | default "en" }}"{{ if and .IsPage (.Param "showToc") (eq (.Param "outlineLayout") "sidebar") (in .TableOfContents "href=") }} data-outline="sidebar"{{ end }}>
   {{ partial "head.html" . }}
-  <body id="top">
-    <div class="site-shell{{ if and .IsHome (eq site.Params.homeLayout "intro") }} landing-shell{{ end }}">
-      {{ partial "header.html" . }}
-      <main class="site-main">
-        {{ block "main" . }}{{ end }}
-      </main>
-      {{ partial "footer.html" . }}
-      <button class="back-to-top" type="button" data-back-to-top hidden>
-        <span aria-hidden="true">↑</span> Top
-      </button>
-    </div>
+  <body id="top" class="site-shell{{ if $landing }} landing-shell{{ end }}">
+    {{ partial "header.html" . }}
+    <main id="main" class="site-main" tabindex="-1">
+      {{ block "main" . }}{{ end }}
+    </main>
+    {{ partial "footer.html" . }}
+    <button class="back-to-top" type="button" data-back-to-top hidden>
+      <span aria-hidden="true">↑</span> Top
+    </button>
     {{ partial "search-dialog.html" . }}
     {{ with resources.Get "js/search.js" | minify | fingerprint }}
       <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
