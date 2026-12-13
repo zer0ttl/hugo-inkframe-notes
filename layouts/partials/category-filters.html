@@ -1,7 +1,7 @@
 {{ $cats := site.Taxonomies.categories }}
 {{ if $cats }}
   <div class="filter-row" aria-label="Categories">
-    <a class="filter-pill is-active" href="{{ site.Home.RelPermalink }}">All</a>
+    <a class="filter-pill is-active" href="{{ (cond .IsSection . site.Home).RelPermalink }}">All</a>
     {{ range $name, $taxonomy := $cats }}
       {{ $termPage := site.GetPage (printf "/categories/%s" ($name | urlize)) }}
       {{ if $termPage }}

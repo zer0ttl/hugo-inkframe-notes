@@ -2,6 +2,6 @@
   <a class="post-card-link" href="{{ .RelPermalink }}" aria-label="Read {{ .Title }}">
     <h2>{{ .Title }}</h2>
     {{ partial "post-meta.html" . }}
-    <p>{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 112 }}{{ end }}</p>
+    <p>{{ with .Description }}{{ . | markdownify | plainify }}{{ else }}{{ .Summary | plainify | truncate 112 }}{{ end }}</p>
   </a>
 </article>
