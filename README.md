@@ -29,7 +29,7 @@ Add the theme import to your site's Hugo configuration. If you already import a 
 Pin the theme version and start the site.
 
 ```sh
-hugo mod get github.com/zer0ttl/hugo-inkframe-notes@v0.1.4
+hugo mod get github.com/zer0ttl/hugo-inkframe-notes@v0.3.0
 hugo server
 ```
 

@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.3.0]
+
+### Changed
+
+- Redesign the intro homepage with a pixel-art computer that grins in dark mode. Set `params.brand` to customize the header or override `layouts/partials/terminal.html` to replace the illustration.
+- Keep `homeLayout = "grid"` as the setting for recent posts, now displayed in rows. Refresh archives, tags, and search results, and narrow the article column.
+- Serve Red Hat Display and Red Hat Text locally and respect reduced-motion preferences.
+
+### Added
+
+- Add a skip link, keyboard-accessible mobile navigation, compact theme controls, and a footer RSS link.
+- Add canonical URLs and page-specific social sharing metadata.
+
+### Fixed
+
+- Make the **All** filter return to the current post section and keep heading permalinks with the last word on narrow screens.
+
 ## [0.2.0]
 
 ### Added
@@ -42,6 +59,7 @@
 
 - Initial release with two homepage layouts, light and dark palettes, archives, tags, search, article outlines, and syntax highlighting.
 
+[0.3.0]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.1.4...v0.2.0
 [0.1.4]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/zer0tl/hugo-inkframe-notes/compare/v0.1.2...v0.1.3
