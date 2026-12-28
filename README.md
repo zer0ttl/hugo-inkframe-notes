@@ -137,6 +137,19 @@ Use `showToc: true` in a post's front matter to show an outline when the post ha
 
 Use language names on fenced code blocks for syntax highlighting. Long lines scroll inside their block, and the Copy code button appears when the browser supports clipboard access. Clipboard access generally requires HTTPS or a loopback address.
 
+### Share images
+
+Set `images` in a post's front matter to choose the picture shown when someone shares its link. The theme uses the first entry.
+
+```yaml
+images:
+  - "images/cover.png"
+```
+
+Use a path inside the post's page bundle, a path under `static/`, or a full URL. JPEG, PNG, WebP, and GIF files in the bundle are converted to JPEG and scaled down to fit 1200 by 1200 pixels. A landscape image around 1200 by 630 pixels suits most sites. The image doesn't appear in the post itself.
+
+Pages without a usable image fall back to `shareImage` in site params, then to `static/android-chrome-512x512.png` if it exists. SVG files also fall back, because social sites don't display them.
+
 ### Archives, tags, and search
 
 Create these content pages with the corresponding front matter. Directory bundles with an `index.md` also work.

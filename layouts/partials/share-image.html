@@ -1,0 +1,24 @@
+{{- /* Returns the absolute URL of the page's share image, from the first entry in `images`, or "". */ -}}
+{{- $page := . -}}
+{{- $url := "" -}}
+{{- $formats := slice "image/jpeg" "image/png" "image/webp" "image/gif" -}}
+{{- range first 1 (slice | append .Params.images) -}}
+  {{- with . -}}
+    {{- $path := . -}}
+    {{- $file := $page.Resources.Get $path -}}
+    {{- if strings.HasSuffix (lower $path) ".svg" -}}
+      {{- /* Social sites don't display SVG. */ -}}
+    {{- else if findRE `^https?://` $path 1 -}}
+      {{- $url = $path -}}
+    {{- else if $file -}}
+      {{- if in $formats $file.MediaType.Type -}}
+        {{- $url = ($file.Fit "1200x1200 jpg").Permalink -}}
+      {{- end -}}
+    {{- else if fileExists (path.Join "static" $path) -}}
+      {{- $url = strings.TrimPrefix "/" $path | absURL -}}
+    {{- else -}}
+      {{- warnf "Share image %q not found for %s" $path $page.Path -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- Use the first `images` entry in a post's front matter as its social share image. Pages without one keep the site's share image.
+
 ## [0.3.0]
 
 ### Changed
