@@ -28,7 +28,10 @@
   <meta property="og:title" content="{{ $title }}">
   <meta property="og:description" content="{{ $description }}">
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
-  {{ with site.Params.shareImage | default (cond (fileExists "static/android-chrome-512x512.png") "android-chrome-512x512.png" "") }}
+  {{ with partial "share-image.html" . }}
+    <meta property="og:image" content="{{ . }}">
+    <meta name="twitter:card" content="summary_large_image">
+  {{ else with site.Params.shareImage | default (cond (fileExists "static/android-chrome-512x512.png") "android-chrome-512x512.png" "") }}
     <meta property="og:image" content="{{ . | absURL }}">
     <meta name="twitter:card" content="summary">
   {{ end }}
