@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.4.0]
 
 ### Added
 
@@ -65,6 +65,7 @@
 
 - Initial release with two homepage layouts, light and dark palettes, archives, tags, search, article outlines, and syntax highlighting.
 
+[0.4.0]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.1.4...v0.2.0
 [0.1.4]: https://github.com/zer0ttl/hugo-inkframe-notes/compare/v0.1.3...v0.1.4
